@@ -16,8 +16,9 @@
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-    <!-- Styles -->
-    {{-- @vite(['resources/css/app.css', 'resources/js/app.js']) --}}
+
+    <!-- Scripts & Styles -->
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
     <link rel="stylesheet" href="{{ asset('css/kusantara.css') }}">
 </head>
 
@@ -41,7 +42,11 @@
         </main>
 
         <!-- Footer -->
-        @include('partials.footer')
+        <footer id="kontak">
+            <div class="container footer-content">
+                <p>&copy; {{ date('Y') }} <strong>PT. Kusantara</strong>. Berkah dalam Setiap Transaksi.</p>
+            </div>
+        </footer>
     </div>
 
     <!-- Custom JS -->
